@@ -6,3 +6,6 @@
 /.idea
 *.csv
 */Florence-2.pdf
+*.npy
+*.json
+/Text Models/Word2Vec/models/
